@@ -1,0 +1,6 @@
+{
+  "name": "Atlas Building & Landscaping",
+  "description": "Premium construction and landscaping services for luxury homes and commercial properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-brand-charcoal: #1A1A1A;
+  --color-brand-forest: #1B2B21;
+  --color-brand-paper: #F9F7F2;
+  --color-brand-gold: #C5A059;
+  --color-brand-border: #E2E2E2;
+  --color-brand-concrete: #666666;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-marquee: marquee 30s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@layer base {
+  body {
+    @apply bg-brand-paper text-brand-charcoal font-sans antialiased selection:bg-brand-gold selection:text-brand-charcoal;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-bold tracking-tighter;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-brand-border;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C5A059 0%, #E2C48E 50%, #C5A059 100%);
+}
+
+.section-divider {
+  @apply border-t border-brand-border;
+}
